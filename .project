@@ -29,4 +29,36 @@
 		<nature>org.eclipse.cdt.managedbuilder.core.managedBuildNature</nature>
 		<nature>org.eclipse.cdt.managedbuilder.core.ScannerConfigNature</nature>
 	</natures>
+	<linkedResources>
+		<link>
+			<name>Core/Src/GopherCAN.c</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/gophercan-lib/GopherCAN.c</locationURI>
+		</link>
+		<link>
+			<name>Core/Src/GopherCAN_network.c</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/gophercan-lib/GopherCAN_network.c</locationURI>
+		</link>
+		<link>
+			<name>Core/Src/adc_lib.c</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/Gopher_Sense/lib/adc_lib.c</locationURI>
+		</link>
+		<link>
+			<name>Core/Src/gopher_sense.c</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/Gopher_Sense/lib/gopher_sense.c</locationURI>
+		</link>
+		<link>
+			<name>Core/Src/module_hw_config.c</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/Gopher_Sense/Build/module_hw_config.c</locationURI>
+		</link>
+		<link>
+			<name>Core/Src/sensors.c</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/Gopher_Sense/Build/sensors.c</locationURI>
+		</link>
+	</linkedResources>
 </projectDescription>

@@ -1,0 +1,10 @@
+../Core/Src/main.c:80:5:main	1
+../Core/Src/main.c:162:6:SystemClock_Config	4
+../Core/Src/main.c:216:13:MX_CAN2_Init	2
+../Core/Src/main.c:253:13:MX_TIM10_Init	2
+../Core/Src/main.c:284:13:MX_USART2_UART_Init	2
+../Core/Src/main.c:317:13:MX_GPIO_Init	1
+../Core/Src/main.c:374:6:main_task	1
+../Core/Src/main.c:393:6:gcan_buffer_task	1
+../Core/Src/main.c:413:6:HAL_TIM_PeriodElapsedCallback	2
+../Core/Src/main.c:431:6:Error_Handler	1
